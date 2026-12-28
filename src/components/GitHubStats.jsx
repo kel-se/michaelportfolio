@@ -74,7 +74,7 @@ export default function GitHubStats() {
 
     let lastMonth = -1;
 
-    contributions.forEach((day, index) => {
+    contributions.forEach((day) => {
       const [year, month, dateNum] = day.date.split("-").map(Number);
       const dayOfWeek = new Date(year, month - 1, dateNum).getDay(); // 0 = Sun
 

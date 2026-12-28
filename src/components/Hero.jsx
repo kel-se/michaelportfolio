@@ -81,6 +81,11 @@ export default function Hero() {
 
         <div className="hero-text">
           <div className="hero-intro">
+            <div className="hero-status-pill">
+              <span className="hero-status-dot" />
+              Available for internship opportunities
+            </div>
+
             <h1 className="hero-title">
               HELLO, I'M <span>KEL</span>
               <span className="verified-badge" aria-hidden="true" title="Verified Developer">

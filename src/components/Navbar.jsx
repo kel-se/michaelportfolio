@@ -1,10 +1,12 @@
 import { FaDownload } from "react-icons/fa";
+import { FiMenu, FiX } from "react-icons/fi";
 import { useState, useEffect } from "react";
 import "../styles/Navbar.css";
 
 export default function Navbar() {
   const [isNavVisible, setIsNavVisible] = useState(true);
   const [prevScrollPos, setPrevScrollPos] = useState(0);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -22,11 +24,21 @@ export default function Navbar() {
   return (
     <nav className={isNavVisible ? "" : "nav-hidden"}>
       <div className="nav-container">
-        <div className="logo" style={{ fontSize: "24px", fontWeight: "bold" }}>
-          <span style={{ color: "#3b82f6" }}>SWE</span> Michael
-        </div>
+        <a className="logo" href="#home" aria-label="Michael's portfolio home">
+          <span>SWE</span> Michael
+        </a>
 
-        <ul>
+        <button
+          type="button"
+          className="nav-menu-button"
+          onClick={() => setIsMenuOpen((open) => !open)}
+          aria-expanded={isMenuOpen}
+          aria-label={isMenuOpen ? "Close navigation" : "Open navigation"}
+        >
+          {isMenuOpen ? <FiX /> : <FiMenu />}
+        </button>
+
+        <ul className={isMenuOpen ? "nav-links nav-links-open" : "nav-links"}>
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#projects">Projects</a></li>
