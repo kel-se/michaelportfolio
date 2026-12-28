@@ -8,6 +8,29 @@ const GITHUB_USERNAME = "kel-se";
 
 const projects = [
   {
+    title: "O.B. (OUROBOROS)",
+    repo: "ai-engineering",
+    description:
+      "O.B. is a local company knowledge assistant. Employees can ask questions and review their conversation history; administrators can manage accounts and policy PDFs.",
+    screenshots: ["/O.B Chatbot.png"],
+    screenshotAlt: ["O.B. OUROBOROS chatbot interface"],
+    techStack: [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "Ollama",
+      "Qwen2.5",
+      "ChromaDB",
+      "nomic-embed-text",
+      "SQLite",
+      "PyMuPDF",
+      "Git / GitHub",
+    ],
+    github: "https://github.com/kel-se/ai-engineering",
+    live: null,
+  },
+  {
     title: "ScentGuard Vent",
     repo: "ScentGuard_new",
     description:
